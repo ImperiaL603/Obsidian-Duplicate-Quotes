@@ -1,0 +1,9 @@
+{
+  "id": "duplicate-quotes",
+  "name": "Duplicate Quotes",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Highlights quotes in index.md that repeat, or nearly repeat, another quote.",
+  "author": "Imperial",
+  "isDesktopOnly": false
+}
